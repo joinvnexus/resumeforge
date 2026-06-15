@@ -49,7 +49,7 @@ export function PreviewPanel() {
       {/* Resume */}
       <div
         id="resume-wrapper"
-        className="w-[794px] bg-white shadow-[var(--shadow-lg)] rounded-[4px] overflow-hidden"
+        className="w-[794px] bg-white shadow-[var(--shadow-lg)] rounded-[4px]"
         style={{
           transformOrigin: 'top center',
           transform: `scale(${scale})`,
